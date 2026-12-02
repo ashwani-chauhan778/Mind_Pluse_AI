@@ -40,3 +40,4 @@ datasets/*
 # Operating system
 .DS_Store
 Thumbs.db
+backend/tests/test_images/

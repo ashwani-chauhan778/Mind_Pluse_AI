@@ -4,6 +4,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from routes.auth_routes import router as auth_router
+from routes.face_routes import router as face_router
 
 from starlette.concurrency import run_in_threadpool
 
@@ -70,6 +71,7 @@ app.add_middleware(
 
 )
 app.include_router(auth_router)
+app.include_router(face_router)
 
 
 # Home Endpoint

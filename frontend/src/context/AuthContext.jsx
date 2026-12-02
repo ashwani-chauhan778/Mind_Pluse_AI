@@ -1,19 +1,15 @@
 import {
-    createContext,
     useEffect,
     useState,
 } from "react";
 
 import authService from "../services/authService";
-
+import { AuthContext } from "./AuthContextStore.js";
 import {
     saveToken,
     getToken,
     removeToken,
 } from "../utils/token";
-
-
-export const AuthContext = createContext(null);
 
 
 export const AuthProvider = ({ children }) => {
@@ -51,7 +47,7 @@ export const AuthProvider = ({ children }) => {
                     setUser(currentUser);
                 }
 
-            } catch (error) {
+            } catch  {
 
                 if (!cancelled) {
 
